@@ -1,9 +1,9 @@
 cask "jattus" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.11.1-preview.1"
-  sha256 arm:   "9ad62b1f0087fdbcc5949f8106fc1347f00558f8de0d14c464b8fc9002b0132c",
-         intel: "5b4dc556563a3f56de7886a085d9761d2cec1a34da5da358b586c40b22914c18"
+  version "1.11.4-preview.1"
+  sha256 arm:   "db537c1be9542d7248cac425d3ac7a478615cb0b35ad8f17dfd9bd0d963f781d",
+         intel: "fd4ee661d1f5b35e0e415e2f8352aa6d40f75bc0aa3ddaba48d89850dfb9b0bb"
 
   url "https://github.com/joejaeyoung/homebrew-jattus/releases/download/v#{version}/jattus-#{version.to_s.split("-").first}-#{arch}.dmg"
   name "jattus"
