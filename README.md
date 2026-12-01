@@ -13,7 +13,7 @@ brew install --cask joejaeyoung/jattus/jattus
 open -a jattus
 ```
 
-현재 공개 버전은 **1.12.5-preview.1**입니다. Apple Silicon과 Intel 앱의 Developer ID 서명, Apple 공증 티켓, Gatekeeper 승인을 확인했습니다.
+현재 공개 버전은 **1.12.6-preview.1**입니다. Apple Silicon과 Intel 앱의 Developer ID 서명, Apple 공증 티켓, Gatekeeper 승인을 확인했습니다.
 
 **친구**에서 GitHub로 로그인하고 친구 연결을 켜면 다른 네트워크의 친구도 초대할 수 있습니다.
 
@@ -32,4 +32,4 @@ brew uninstall --cask joejaeyoung/jattus/jattus
 
 ## 직접 다운로드
 
-공개 릴리스에서 Apple Silicon은 `jattus-1.12.5-arm64.zip`, Intel은 `jattus-1.12.5-x64.zip`를 선택하세요. 같은 릴리스에서 해당 버전의 대응 소스도 받을 수 있습니다. [1.12.5 미리보기 릴리스](https://github.com/joejaeyoung/homebrew-jattus/releases/tag/v1.12.5-preview.1)
+공개 릴리스에서 Apple Silicon은 `jattus-1.12.6-arm64.zip`, Intel은 `jattus-1.12.6-x64.zip`를 선택하세요. 같은 릴리스에서 해당 버전의 대응 소스도 받을 수 있습니다. [1.12.6 미리보기 릴리스](https://github.com/joejaeyoung/homebrew-jattus/releases/tag/v1.12.6-preview.1)
