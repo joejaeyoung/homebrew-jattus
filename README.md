@@ -8,6 +8,7 @@ macOS 15 Sequoia 이상에서 Apple Silicon과 Intel Mac을 지원합니다. Hom
 
 ```sh
 brew tap joejaeyoung/jattus
+brew trust --cask joejaeyoung/jattus/jattus  # Homebrew 7
 brew install --cask joejaeyoung/jattus/jattus
 open -a jattus
 ```
