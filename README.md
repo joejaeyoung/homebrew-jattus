@@ -1,6 +1,6 @@
 # jattus
 
-jattus는 Mac 메뉴 막대에서 집중 타이머, 친구와 함께 쓰는 집중방, 클립보드 기록을 여는 데스크톱 펫입니다. **1.12.19-preview.1**은 macOS 15 이상에서 Apple Silicon과 Intel을 지원합니다.
+jattus는 Mac 메뉴 막대에서 집중 타이머, 친구와 함께 쓰는 집중방, 클립보드 기록을 여는 데스크톱 펫입니다. **1.12.20-preview.1**은 macOS 15 이상에서 Apple Silicon과 Intel을 지원합니다.
 
 ## 설치
 
@@ -25,6 +25,6 @@ brew update
 brew upgrade --cask joejaeyoung/jattus/jattus
 ```
 
-직접 설치했다면 사용 중인 Mac에 맞는 ZIP을 받으세요. [Apple Silicon](https://github.com/joejaeyoung/homebrew-jattus/releases/download/v1.12.19-preview.1/jattus-1.12.19-arm64.zip) · [Intel](https://github.com/joejaeyoung/homebrew-jattus/releases/download/v1.12.19-preview.1/jattus-1.12.19-x64.zip) · [대응 소스](https://github.com/joejaeyoung/homebrew-jattus/releases/download/v1.12.19-preview.1/jattus-1.12.19-source.tar.gz) · [SHA-256](https://github.com/joejaeyoung/homebrew-jattus/releases/download/v1.12.19-preview.1/SHA256SUMS)
+직접 설치했다면 사용 중인 Mac에 맞는 ZIP을 받으세요. [Apple Silicon](https://github.com/joejaeyoung/homebrew-jattus/releases/download/v1.12.20-preview.1/jattus-1.12.20-arm64.zip) · [Intel](https://github.com/joejaeyoung/homebrew-jattus/releases/download/v1.12.20-preview.1/jattus-1.12.20-x64.zip) · [대응 소스](https://github.com/joejaeyoung/homebrew-jattus/releases/download/v1.12.20-preview.1/jattus-1.12.20-source.tar.gz) · [SHA-256](https://github.com/joejaeyoung/homebrew-jattus/releases/download/v1.12.20-preview.1/SHA256SUMS)
 
 Homebrew로 설치한 앱은 `brew uninstall --cask joejaeyoung/jattus/jattus`로 제거할 수 있습니다.
